@@ -1,5 +1,3 @@
-# Till Quandel
-
 I build tools I actually use — for taking verifiable notes and keeping my own
 data in open formats.
 
