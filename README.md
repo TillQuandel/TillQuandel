@@ -18,5 +18,4 @@ data in open formats.
   instead of leaving sync-conflict copies. TypeScript.
 - **[qonspekt](https://github.com/TillQuandel/qonspekt)** — archived experiment:
   paste an article, get atomic notes back, entirely in the browser with your own
-  API key. The [demo](https://tillquandel.github.io/qonspekt/) still runs; the
-  ideas moved into atomic-notes.
+  API key. The ideas moved into atomic-notes.
