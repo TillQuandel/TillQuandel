@@ -19,3 +19,17 @@ data in open formats.
 - **[qonspekt](https://github.com/TillQuandel/qonspekt)** — archived experiment:
   paste an article, get atomic notes back, entirely in the browser with your own
   API key. The ideas moved into atomic-notes.
+
+## What I work with
+
+- **Languages:** Python · TypeScript · Kotlin · PowerShell · SQL (basics)
+- **Data:** Power BI · Power Query/M · data modeling · metadata management &
+  business glossaries
+- **LLM tooling:** note pipelines with built-in faithfulness/hallucination
+  checks · evaluation harnesses · agentic workflows
+
+## Interests
+
+Knowledge management and Zettelkasten-style note systems · LLM evaluation
+(faithfulness, reproducibility of LLM-as-judge) · information retrieval ·
+data governance · keeping personal data in open formats
