@@ -1,9 +1,7 @@
 # Till Quandel
 
-Working student in Data Excellence at GASAG, finishing a B.A. in Information
-Science at Humboldt-Universität zu Berlin. Most of what's here are tools I
-built because I use them myself — for taking verifiable notes and keeping my
-own data in open formats.
+I build tools I actually use — for taking verifiable notes and keeping my own
+data in open formats.
 
 ## Projects
 
