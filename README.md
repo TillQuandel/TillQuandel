@@ -22,9 +22,7 @@ data in open formats.
 
 ## What I work with
 
-- **Languages:** Python · TypeScript · Kotlin · PowerShell · SQL (basics)
-- **Data:** Power BI · Power Query/M · data modeling · metadata management &
-  business glossaries
+- **Languages:** Python · TypeScript · Kotlin · SQL (basics)
 - **LLM tooling:** note pipelines with built-in faithfulness/hallucination
   checks · evaluation harnesses · agentic workflows
 
