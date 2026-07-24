@@ -3,7 +3,7 @@ data in open formats.
 
 ## What I work with
 
-- **Languages:** Python · TypeScript · Kotlin · SQL (basics)
+- **Languages:** Python · TypeScript · Kotlin · SQL
 - **LLM tooling:** note pipelines with built-in faithfulness/hallucination
   checks · evaluation harnesses · agentic workflows
 
